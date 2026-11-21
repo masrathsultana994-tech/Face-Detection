@@ -1,0 +1,26 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Mac system files
+.DS_Store
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Logs
+*.log
