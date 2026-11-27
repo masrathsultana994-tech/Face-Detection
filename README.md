@@ -1,17 +1,26 @@
-
 # Real-Time Face Detection Using Python and OpenCV
 
 ## Project Overview
-This project is a real-time face detection system developed using Python and OpenCV. It uses the Haar Cascade Classifier to detect human faces through a webcam and highlights detected faces with rectangular bounding boxes.
+
+This project is a real-time face detection application developed using Python and OpenCV. It uses the Haar Cascade Classifier to detect multiple human faces through a webcam and highlights them with rectangular bounding boxes.
+
+The application also displays a face detection label and the total number of detected faces in real time.
 
 ## Features
+
 - Real-time face detection using a webcam.
+- Detects multiple faces simultaneously.
 - Uses OpenCV Haar Cascade Classifier.
-- Converts video frames into grayscale for face detection.
-- Draws rectangular boxes around detected faces.
-- Allows users to exit the application by pressing the Q key.
+- Converts video frames into grayscale.
+- Improves image contrast using histogram equalization.
+- Highlights detected faces with blue rectangular bounding boxes.
+- Displays a "Face Detected" label.
+- Displays the total number of detected faces.
+- Includes error handling for camera and model initialization.
+- Press Q to exit the application.
 
 ## Technologies Used
+
 - Python
 - OpenCV
 - Haar Cascade Classifier
@@ -21,9 +30,11 @@ This project is a real-time face detection system developed using Python and Ope
 ```text
 Face-Detection/
 │
-├── face_detection.py
+├── main.py
+├── haarcascade_frontalface_default.xml
 ├── requirements.txt
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
 ## Installation and Setup
@@ -31,7 +42,7 @@ Face-Detection/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/masrathsultana994-tech/Face-Detection.git
 ```
 
 ### Step 2: Navigate to the Project Folder
@@ -40,41 +51,61 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 cd Face-Detection
 ```
 
-### Step 3: Install Required Libraries
+### Step 3: Create a Virtual Environment
+
+```bash
+python3 -m venv .venv
+```
+
+### Step 4: Activate the Virtual Environment
+
+For macOS and Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+### Step 5: Install Required Libraries
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Step 4: Run the Project
+### Step 6: Run the Project
 
 ```bash
-python face_detection.py
+python main.py
 ```
 
-Make sure your webcam is connected and accessible.
+Make sure your webcam is connected and camera permission is enabled.
 
 ## How It Works
 
-1. Loads the Haar Cascade frontal face detection model.
-2. Accesses the webcam using OpenCV.
+1. Loads the Haar Cascade face detection model provided by OpenCV.
+2. Initializes the webcam.
 3. Captures video frames continuously.
 4. Converts each frame into grayscale.
-5. Detects faces using the Haar Cascade Classifier.
-6. Draws rectangular boxes around detected faces.
-7. Displays the live video until the user presses Q.
+5. Applies histogram equalization to improve image contrast.
+6. Detects faces using the Haar Cascade Classifier.
+7. Draws rectangular bounding boxes around detected faces.
+8. Displays face labels and the total face count.
+9. Continues until the user presses Q.
 
 ## How to Exit
-Press the Q key on your keyboard to close the application.
+
+Press the **Q** key on your keyboard to close the webcam window and stop the application.
 
 ## Future Improvements
-- Detect multiple faces more efficiently.
-- Improve detection accuracy under different lighting conditions.
-- Add face recognition functionality.
-- Build a graphical user interface.
+
+- Improve face detection accuracy under different lighting conditions.
+- Implement face recognition functionality.
+- Develop a graphical user interface.
+- Add face detection from uploaded images and video files.
 
 ## Author
+
 Masrath Sultana
 
 ## License
-This project is open-source and available for educational purposes.
+
+This project is available for educational and learning purposes.
